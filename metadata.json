@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Tenant Config",
+  "description": "SQLAlchemy Python Module generation containing encrypted tenant storage mapping logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
